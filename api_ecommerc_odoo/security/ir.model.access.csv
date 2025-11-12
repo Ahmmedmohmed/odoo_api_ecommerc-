@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mobile_otp,mobile_otp,model_mobile_otp,,1,1,1,1
+access_mobile_wishlist_public,Mobile Wishlist Access,model_mobile_wishlist,base.group_public,1,1,1,1
+access_build_collection_public,Build Collection Access,model_build_collection,base.group_public,1,1,1,1
+access_build_space_public,Build Space Access,model_build_space,base.group_public,1,1,1,1
+access_build_space_line_public,Build Space Line Access,model_build_space_line,base.group_public,1,1,1,1
